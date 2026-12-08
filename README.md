@@ -68,4 +68,4 @@ su -c "appmute reset"
 
 ## Testing
 
-- Tested on Android 15 Rising OS.
+- Tested and working on Android 15 and 17 AOSP custom ROMS.
