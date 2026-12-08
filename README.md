@@ -65,3 +65,7 @@ su -c "appmute reset"
 - Work profiles and cloned apps are not covered.
 - `android` and `com.android.systemui` are blocked to avoid muting system sounds.
 - Some ROMs may handle app-ops differently.
+
+## Testing
+
+- Tested on Android 15 Rising OS.
